@@ -65,26 +65,6 @@ I turn messy real-world data (dozens of vendor APIs, IoT devices, cameras and mu
 
 <p align="center"><sub>Also: InfluxDB · MQTT · Traefik · Helm · Harbor · SOPS + age · Keycloak · OpenTelemetry · Jaeger · Flower · LangGraph · Microsoft Fabric · Power BI</sub></p>
 
-## 🧭 How I work
-
-<details>
-<summary><b>Eleven habits from running production systems</b> (I learned most of them the hard way)</summary>
-<br/>
-
-1. **Production is read-only until proven otherwise.** I gather evidence, write the diagnosis and the fix, and only then touch anything.
-2. **Verify before shipping, watch while it lands.** Every image is in the registry, the diff shows only what I expect, and I check from outside. "Running" isn't the same as working.
-3. **Narrate the waits.** Rollouts and image pulls are where incidents hide, so I report anomalies the moment they appear.
-4. **Secrets never travel in clear text.** SOPS + age in the repo, passwords through stdin, never a plaintext copy on disk.
-5. **Rehearse irreversible changes.** Schema migrations run against a local copy first.
-6. **Write down the traps.** CRLF, missing trailing newlines, `*` in filenames: the next person shouldn't pay for them twice.
-7. **Architecture as a shared vocabulary.** Hexagonal + CQRS with the same layers in every service, so anyone can find their way around.
-8. **Small, traceable changes.** Ticket → branch → plan → verify → atomic commits → a merge request someone can actually review.
-9. **Less code, on purpose.** Does it need to exist? Does the platform already do it? If I take a shortcut, I say so in a comment.
-10. **Encode what the team knows.** Playbooks that people and AI agents can both follow, under the same rules.
-11. **Be honest about results.** When I re-evaluated my own FL prototype, I found no significant federated-vs-centralised gap and I found data leakage. That's worth more than a pretty chart.
-
-</details>
-
 ---
 
 <p align="center">
