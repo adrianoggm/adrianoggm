@@ -10,7 +10,6 @@
   <a href="https://adrianoggm.github.io/"><img src="https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/adriano-garc%C3%ADa-giralda-milena-7b7a152a9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:adrianogarciagiraldamilena@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/adrianolol12345"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
 </div>
